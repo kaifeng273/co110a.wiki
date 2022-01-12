@@ -17,24 +17,32 @@ CHIP ALU {
 
     PARTS:
    // Put you code here:
-   Mux16(a=x, b=false, sel=zx, out=t1);
-   Not16(in=t1, out=t2);
-   Mux16(a=t1, b=t2, sel=nx, out=t3);
+   // zx
+   Mux16(a = x, b = false, sel = zx, out = xzx);
+   // nx
+   Not16(in = xzx, out = Nxzx);
+   Mux16(a = xzx, b = Nxzx, sel = nx, out = xzxnx);
 
-   Mux16(a=y, b=false, sel=zy, out=t4);
-   Not16(in=t4, out=t5);
-   Mux16(a=t4, b=t5, sel=ny, out=t6);
+   // zy
+   Mux16(a = y, b = false, sel = zy, out = yzy);
+   // ny 
+   Not16(in = yzy, out = Nyzy);
+   Mux16(a = yzy, b = Nyzy, sel = ny, out = yzyny);
 
-   And16(a=t3, b=t6, out=t7);
-   Add16(a=t3, b=t6, out=t8);
-   Mux16(a=t7, b=t8, sel=f, out=t9);
-   Not16(in=t9, out=t10);
-   Mux16(a=t9, b=t10, sel=no, out=out,out[0..7]=t11, out[8..15]=t12, out[15]=ng);
+   // f
+   Add16(a = xzxnx, b = yzyny, out = Addxy);
+   And16(a = xzxnx, b = yzyny, out = Andxy);
+   Mux16(a = Andxy, b = Addxy, sel = f, out = xyf);
 
-   Or8Way(in=t11,out=t13);
-   Or8Way(in=t12,out=t14);
-   Or(a=t13, b=t14, out=t15);
-   Not(in=t15, out=zr);
+   // no // ng 
+   Not16(in = xyf, out = Nxyf);
+   Mux16(a = xyf, b = Nxyf, sel = no, out = out, out[0..7]=outP1,out[8..15]=outP2, out[15] = ng);
+   
+   // zr
+   Or8Way(in = outP1, out = OrOut01);
+   Or8Way(in = outP2, out = OrOut02);
+   Or(a = OrOut01, b = OrOut02, out = Nzr);
+   Not(in = Nzr, out = zr);
 
 }
 ```
