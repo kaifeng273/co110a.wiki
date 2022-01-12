@@ -38,7 +38,7 @@
 19.  0;JMP
 
 ```
-![image]
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week7/picture/mult.png)
 ## Fill.asm
 ```
 // This file is part of www.nand2tetris.org
@@ -107,4 +107,4 @@
 33. 0;JMP
 
 ```
-![image]
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week7/picture/fill.png)
