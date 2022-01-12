@@ -1,4 +1,4 @@
-##Bit
+## Bit
 ```
 CHIP Bit {
     IN in, load;
@@ -11,7 +11,7 @@ CHIP Bit {
 }
 ```
 ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week5/picture/bit.png)
-##Register
+## Register
 ```
 CHIP Register {
     IN in[16], load;
@@ -38,7 +38,7 @@ CHIP Register {
 }
 ```
 ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week5/picture/register.png)
-##RAM8
+## RAM8
 ```
 CHIP RAM8 {
     IN in[16], load, address[3];
