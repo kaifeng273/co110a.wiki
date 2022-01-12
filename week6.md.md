@@ -95,4 +95,4 @@ CHIP PC {
     Register(in = OBILR, load = true, out = OB,out = out);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week6/picture/bit.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week6/picture/pc.png)
