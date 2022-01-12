@@ -11,12 +11,12 @@
 // Put your code here.
 
 // 填入第一個值
-0.   @2     // 第一個值
+0.   @5     // 第一個值
 1.   D=A    // 值放入D
 2.   @0     
 3.   M=D    // 把 D 填入 M 0
 
-4.   @4     // 第二個值
+4.   @6     // 第二個值
 5.   D=A    // 值放入D
 6.   @1
 7.   M=D    // 把 D 填入 M 1
@@ -38,7 +38,8 @@
 19.  0;JMP
 
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week7/picture/mult.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week7/picture/mult1.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week7/picture/mult2.png)
 ## Fill.asm
 ```
 // This file is part of www.nand2tetris.org
