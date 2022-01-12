@@ -54,7 +54,7 @@ CHIP Add16 {
    FullAdder(a=a[15], b=b[15], c=t15, carry=t16, sum=out[15]);
 }
 ```
- ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/adder16.png)
+ ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/adde16.png)
 ## Inc16
 ```
 CHIP Inc16 {
