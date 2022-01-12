@@ -23,7 +23,7 @@ CHIP Not16 {
     Not(in=in[15],out=out[15]);
 }
 ```
- ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/not.png)
+ ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/not16.png)
 ## And16
 ```
 CHIP And16 {
@@ -50,7 +50,7 @@ CHIP And16 {
     And(a=a[15], b=b[15], out=out[15]);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/and.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/and16.png)
 ## Or16
 ```
 CHIP Or16 {
@@ -77,7 +77,7 @@ CHIP Or16 {
     Or(a=a[15], b=b[15], out=out[15]);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/or.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/or16.png)
 ## Mux16
 ```
 CHIP Mux16 {
@@ -104,7 +104,7 @@ CHIP Mux16 {
     Mux(a=a[15], b=b[15], sel=sel, out=out[15]);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/xor.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/mux16.png)
 ## Or8Way
 ```
 CHIP Or8Way {
@@ -121,7 +121,7 @@ CHIP Or8Way {
     Or(a=or05, b=or06, out=out);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/mux.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/or8way.png)
 ## Mux4Way16
 ```
 CHIP Mux4Way16 {
@@ -135,7 +135,7 @@ CHIP Mux4Way16 {
     Mux16(a=t1, b=t2, sel=sel[1], out=out);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/dmux.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/mux4way16.png)
 ## Mux8Way16
 ```
 CHIP Mux8Way16 {
@@ -151,6 +151,7 @@ CHIP Mux8Way16 {
     Mux16(a=t1, b=t2, sel=sel[2], out=out);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/mux8way16.png)
 ## DMux4Way
 ```
 CHIP DMux4Way {
@@ -163,7 +164,7 @@ CHIP DMux4Way {
     DMux(in=in, sel=sel[1], a=c, b=d);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/dmux.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/dmux4way.png)
 ## DMux8Way
 ```
 CHIP DMux8Way {
@@ -179,7 +180,7 @@ CHIP DMux8Way {
     DMux(in=t2, sel=sel[1], a=g, b=h);
 }
 ```
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/dmux.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/dmux8way.png)
 ## 迪摩根定理證明
 ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/迪摩根.png)
 ## 七段顯示器--a
