@@ -7,7 +7,6 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }
 ```
-https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/not.png
 ## And
 ```
 CHIP And {
