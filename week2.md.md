@@ -181,8 +181,8 @@ CHIP DMux8Way {
 ```
 ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/dmux.png)
 ## 迪摩根定理證明
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week2/picture/迪摩根.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/迪摩根.png)
 ## 七段顯示器--a
-![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week2/picture/七段顯示.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/wee2/picture/七段顯示.png)
 
 
