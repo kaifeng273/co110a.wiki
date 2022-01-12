@@ -26,7 +26,8 @@ CHIP FullAdder {
     And(a=b, b=c, out=t4);
     Or(a=t2, b=t3, out=t5);
     Or(a=t4, b=t5, out=carry);
-}```
+}
+```
  ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/not.png)
 ## Adder16
 ```
