@@ -10,7 +10,7 @@ CHIP HalfAdder {
     And(a=a, b=b, out=carry);
 }
 ```
- ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/not.png)
+ ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/halfadder.png)
 ## FullAdder
 ```
 CHIP FullAdder {
@@ -28,7 +28,7 @@ CHIP FullAdder {
     Or(a=t4, b=t5, out=carry);
 }
 ```
- ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/not.png)
+ ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/fulladder.png)
 ## Adder16
 ```
 CHIP Add16 {
@@ -54,7 +54,7 @@ CHIP Add16 {
    FullAdder(a=a[15], b=b[15], c=t15, carry=t16, sum=out[15]);
 }
 ```
- ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/not.png)
+ ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/adder16.png)
 ## Inc16
 ```
 CHIP Inc16 {
@@ -80,4 +80,4 @@ CHIP Inc16 {
    HalfAdder(a=in[15], b=t15, carry=t16, sum=out[15]);
 }
 ```
- ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/not.png)
+ ![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week3/picture/inc16.png)
