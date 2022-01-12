@@ -2,14 +2,13 @@
 ```
 CHIP ALU {
     IN  
-        x[16], y[16],  // 16-bit inputs        
-        zx, // zero the x input?
-        nx, // negate the x input?
-        zy, // zero the y input?
-        ny, // negate the y input?
-        f,  // compute out = x + y (if 1) or x & y (if 0)
-        no; // negate the out output?
-
+        x[16], y[16],  
+        zx,
+        nx, 
+        zy, 
+        ny, 
+        f,  
+        no; 
     OUT 
         out[16], // 16-bit output
         zr, // 1 if (out == 0), 0 otherwise
