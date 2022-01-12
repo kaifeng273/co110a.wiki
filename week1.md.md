@@ -18,6 +18,7 @@ CHIP And {
     Not(in=miku,out=out);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/and.png)
 ## Or
 ```
 CHIP Or {
@@ -29,6 +30,7 @@ CHIP Or {
     Nand(a=na, b=nb, out=out);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/or.png)
 ## Xor
 ```
 CHIP Xor {
@@ -40,6 +42,7 @@ CHIP Xor {
     And(a=miku,b=miko,out=out);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/xor.png)
 ## Mux
 ```
 CHIP Mux {
@@ -52,6 +55,7 @@ CHIP Mux {
     Or(a=as, b=bs, out=out);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/mux.png)
 ## DMux
 ```
 CHIP DMux {
@@ -63,3 +67,4 @@ CHIP DMux {
     And(a=sel,b=in,out=b);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week1/picture/dmux.png)
