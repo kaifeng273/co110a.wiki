@@ -10,7 +10,7 @@ CHIP Bit {
     DFF(in = temp, out = self, out = out );
 }
 ```
-image(https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week5/picture/bit.png)
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week5/picture/bit.png)
 ##Register
 ```
 CHIP Register {
@@ -37,6 +37,7 @@ CHIP Register {
     Bit(in = in[15], load = load, out = out[15]);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week5/picture/register.png)
 ##RAM8
 ```
 CHIP RAM8 {
@@ -57,3 +58,4 @@ CHIP RAM8 {
     Mux8Way16(a=ra, b=rb, c=rc, d=rd, e=re, f=rf, g=rg, h=rh, sel=address, out=out);
 }
 ```
+![image](https://raw.githubusercontent.com/kaifeng273/co110a/master/home/week5/picture/ram8.png)
