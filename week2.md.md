@@ -31,7 +31,6 @@ CHIP And16 {
     OUT out[16];
 
     PARTS:
-    // Put your code here:
     And(a=a[0], b=b[0], out=out[0]);
     And(a=a[1], b=b[1], out=out[1]);
     And(a=a[2], b=b[2], out=out[2]);
@@ -58,7 +57,6 @@ CHIP Or16 {
     OUT out[16];
 
     PARTS:
-    // Put your code here:
     Or(a=a[0], b=b[0], out=out[0]);
     Or(a=a[1], b=b[1], out=out[1]);
     Or(a=a[2], b=b[2], out=out[2]);
@@ -85,7 +83,6 @@ CHIP Mux16 {
     OUT out[16];
 
     PARTS:
-    // Put your code here:
     Mux(a=a[0], b=b[0], sel=sel, out=out[0]);
     Mux(a=a[1], b=b[1], sel=sel, out=out[1]);
     Mux(a=a[2], b=b[2], sel=sel, out=out[2]);
@@ -129,7 +126,6 @@ CHIP Mux4Way16 {
     OUT out[16];
 
     PARTS:
-    // Put your code here:
     Mux16(a=a, b=b, sel=sel[0], out=t1);
     Mux16(a=c, b=d, sel=sel[0], out=t2);
     Mux16(a=t1, b=t2, sel=sel[1], out=out);
@@ -145,7 +141,6 @@ CHIP Mux8Way16 {
     OUT out[16];
 
     PARTS:
-    // Put your code here:
     Mux4Way16(a=a, b=b, c=c, d=d, sel[0]=sel[0], sel[1]=sel[1], out=t1);
     Mux4Way16(a=e, b=f, c=g, d=h, sel[0]=sel[0], sel[1]=sel[1], out=t2);
     Mux16(a=t1, b=t2, sel=sel[2], out=out);
@@ -159,7 +154,6 @@ CHIP DMux4Way {
     OUT a, b, c, d;
 
     PARTS:
-    // Put your code here:
     DMux(in=in, sel=sel[0], a=a, b=b);
     DMux(in=in, sel=sel[1], a=c, b=d);
 }
@@ -172,7 +166,6 @@ CHIP DMux8Way {
     OUT a, b, c, d, e, f, g, h;
 
     PARTS:
-    // Put your code here:
     DMux(in=in, sel=sel[2], a=t1, b=t2);
     DMux(in=t1, sel=sel[0], a=a, b=b);
     DMux(in=t2, sel=sel[0], a=e, b=f);
